@@ -1,0 +1,92 @@
+{
+  "test_permissions.py": [
+    "https://raw.githubusercontent.com/anthropics/claude-agent-sdk-python/6194733ee06e0a032d1c34afaafe0363d23aeb1e/tests/test_permissions.py",
+    "c064ffe349bcbcdb13e318d5b1755ca1c4caabb15f67a2165c44665cb5637805",
+    "https://api.github.com/repos/anthropics/claude-agent-sdk-python/git/blobs/73a1d19c84f130964e4b3572ed4f452e1b9cb49e"
+  ],
+  "test_interruption.py": [
+    "https://raw.githubusercontent.com/langchain-ai/langgraph/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/tests/test_interruption.py",
+    "a5a487fb90d4011ad4bbaea444e5dc748f4fd3d34c445b9ae7e2d893862296dc",
+    "https://api.github.com/repos/langchain-ai/langgraph/git/blobs/98ee579aad43c4a0198c9af39c853ab182f0f4ec"
+  ],
+  "test_strict_resume.py": [
+    "https://raw.githubusercontent.com/langchain-ai/langgraph/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/tests/test_strict_resume.py",
+    "525b83d963b2449e1e18c8b8d61124d1f1cd17fab178d704b4997fd1b1784b01",
+    "https://api.github.com/repos/langchain-ai/langgraph/git/blobs/22c98436b09bccb031fd4fde54a41a6aa28292f5"
+  ],
+  "tests/any_str.py": [
+    "https://raw.githubusercontent.com/langchain-ai/langgraph/2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26/libs/langgraph/tests/any_str.py",
+    "1c23d38710cf18df844f9acbe8e889a50b245478bd4948372a13937be0f40166",
+    "https://api.github.com/repos/langchain-ai/langgraph/git/blobs/228f15a57e10fa067d102a4d0750c004a8ac9c13"
+  ],
+  "test_mcp.py": [
+    "https://raw.githubusercontent.com/modelcontextprotocol/python-sdk/528341bdd3b0a60b68823050865b18243e6c49ac/tests/client/test_session.py",
+    "42e5866caf06dd8afe71222dc7ebd0070acc4dd761a2987ee131f26b3666aa64",
+    "https://api.github.com/repos/modelcontextprotocol/python-sdk/git/blobs/7acbe01ce3a74f1ced1e8dc18add6d8a336ad43c"
+  ],
+  "test_next.py": [
+    "https://raw.githubusercontent.com/a2aproject/a2a-python/42bd1b9e7dded3bd9842014b559a601a8ed4c751/tests/server/tasks/test_task_manager.py",
+    "6899fa55fac4ec57cc7a952d9e3c20e079405d4aee728d335477695ca83aa46d",
+    "https://api.github.com/repos/a2aproject/a2a-python/git/blobs/46afc124ffb60a8f976f5ac27076e22e0a22bd96"
+  ],
+  "test_stable.py": [
+    "https://raw.githubusercontent.com/a2aproject/a2a-python/v1.4.1/tests/server/tasks/test_task_manager.py",
+    "f8cf4439f586e058d26126992b68dce47f387d287efc6b7c3c3c35fcd5ccd4fc",
+    "https://raw.githubusercontent.com/a2aproject/a2a-python/v1.4.1/tests/server/tasks/test_task_manager.py"
+  ],
+  "skills-ref/src/skills_ref/parser.py": [
+    "https://raw.githubusercontent.com/agentskills/agentskills/83021e2be457a9b6679148719c1f6074f0ad975e/skills-ref/src/skills_ref/parser.py",
+    "9a74c9a90eb217b82bec27570332eab74547acfbee2973c0a8bcd23f6c7bc211",
+    "https://api.github.com/repos/agentskills/agentskills/git/blobs/690c14e27b61405e3b1346dc22c8678cd3e79b35"
+  ],
+  "skills-ref/src/skills_ref/validator.py": [
+    "https://raw.githubusercontent.com/agentskills/agentskills/83021e2be457a9b6679148719c1f6074f0ad975e/skills-ref/src/skills_ref/validator.py",
+    "b5ee3d8537c83c959c31c2cb080a5227646ede5aea545f1ac835ed3c4645f6c5",
+    "https://api.github.com/repos/agentskills/agentskills/git/blobs/22cf6f8ae5f905d780cb097c0938711cc37016a9"
+  ],
+  "skills-ref/tests/test_validator.py": [
+    "https://raw.githubusercontent.com/agentskills/agentskills/83021e2be457a9b6679148719c1f6074f0ad975e/skills-ref/tests/test_validator.py",
+    "daafa296fffd05be21dbd451d93d81ea4155ab6386934a5a522c3483aee6a7e4",
+    "https://api.github.com/repos/agentskills/agentskills/git/blobs/3b5e89da7af4b5db2eb8aa74d35a5f7e2e3893c7"
+  ],
+  "skills-ref/src/skills_ref/prompt.py": [
+    "https://raw.githubusercontent.com/agentskills/agentskills/83021e2be457a9b6679148719c1f6074f0ad975e/skills-ref/src/skills_ref/prompt.py",
+    "8ed90a61685b84050a8fde32e63d5f3f04c205b05bfc5f8ef4bb2f101cc9cf15",
+    "https://api.github.com/repos/agentskills/agentskills/git/blobs/3a7d714bf60745a04e025764e724e9043791b6e9"
+  ],
+  "skills-ref/src/skills_ref/__init__.py": [
+    "https://raw.githubusercontent.com/agentskills/agentskills/83021e2be457a9b6679148719c1f6074f0ad975e/skills-ref/src/skills_ref/__init__.py",
+    "a3da705c4847ac19c016f67e3a6c56a94e160986a823d148c21dca4c9b312b4a",
+    "https://api.github.com/repos/agentskills/agentskills/git/blobs/43776daaf113e072d0e3cd7bed8d898ba4e12939"
+  ],
+  "skills-ref/src/skills_ref/cli.py": [
+    "https://raw.githubusercontent.com/agentskills/agentskills/83021e2be457a9b6679148719c1f6074f0ad975e/skills-ref/src/skills_ref/cli.py",
+    "cdcc2cc418cac2e47340455b406e39a73c0906d6184e0920d12e8c341ce5b139",
+    "https://api.github.com/repos/agentskills/agentskills/git/blobs/9af9fc3068a6420d8d0715616b11d2628e10a86a"
+  ],
+  "skills-ref/src/skills_ref/errors.py": [
+    "https://raw.githubusercontent.com/agentskills/agentskills/83021e2be457a9b6679148719c1f6074f0ad975e/skills-ref/src/skills_ref/errors.py",
+    "5780d314db735400c3959d20ed19a8c59445786d35a1a1b7cf368f01576d91f4",
+    "https://api.github.com/repos/agentskills/agentskills/git/blobs/e9b49b50a02f27a08df2d9561c7d1973974ab17f"
+  ],
+  "skills-ref/src/skills_ref/models.py": [
+    "https://raw.githubusercontent.com/agentskills/agentskills/83021e2be457a9b6679148719c1f6074f0ad975e/skills-ref/src/skills_ref/models.py",
+    "c6645fcfc04c78e773657856e8c6058e43951ce283e9b303ca721df1acac6a7b",
+    "https://api.github.com/repos/agentskills/agentskills/git/blobs/77fa89ed2ccce99b10068fccd2ca26a2db24b1b1"
+  ],
+  "skills-ref/tests/__init__.py": [
+    "https://raw.githubusercontent.com/agentskills/agentskills/83021e2be457a9b6679148719c1f6074f0ad975e/skills-ref/tests/__init__.py",
+    "16095d8892a0168d9e49b2ab4d45b8ef288f2499a28ebcc93acd2ba73a7d9f6d",
+    "https://api.github.com/repos/agentskills/agentskills/git/blobs/e33067fe47fd1bc61c34344e24be742f12d992da"
+  ],
+  "skills-ref/tests/test_parser.py": [
+    "https://raw.githubusercontent.com/agentskills/agentskills/83021e2be457a9b6679148719c1f6074f0ad975e/skills-ref/tests/test_parser.py",
+    "362cc3be360e9a7b1bbe61d78cbd1ec2433971a6448eb7808c21f78f132285c2",
+    "https://api.github.com/repos/agentskills/agentskills/git/blobs/c1b9c4a1c7c14f55cffcdccfa5028eefb5f9ffd3"
+  ],
+  "skills-ref/tests/test_prompt.py": [
+    "https://raw.githubusercontent.com/agentskills/agentskills/83021e2be457a9b6679148719c1f6074f0ad975e/skills-ref/tests/test_prompt.py",
+    "f324cf101f21f5924618a14c48e4f79c6f93bc34895d159ceb171bee7197a419",
+    "https://api.github.com/repos/agentskills/agentskills/git/blobs/3173c5e7b31e129653c7c82fbb9f4be8a5ffde4f"
+  ]
+}
